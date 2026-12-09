@@ -42,4 +42,4 @@ outer card.
 
 ## Status
 
-Private repo for now. MIT licensed; flip to public when ready.
+MIT licensed.
