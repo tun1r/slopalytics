@@ -55,7 +55,11 @@ Triggers: "slopalytics", "slopolitic", "slop", black-and-orange chart or
 dashboard, token/cost economics, benchmark comparisons, ranked charts
 without card clutter.
 
-## Testing with agy (Antigravity CLI)
+## Testing in any agent (agy example)
+
+The prompt below works in every supported agent (Claude Code, Codex,
+Antigravity/agy, Cursor, OpenCode, Muse in T3 Code). Verified
+end-to-end with `agy`:
 
 ```bash
 agy -p "Use the slopalytics skill. Create a standalone HTML file named spend.html in the current directory: a slopalytics-style chart of monthly AI subscription spend, Jan-Jun: Claude \$20, Codex \$20, Cursor \$20, OpenCode \$0, Gemini \$0, total \$300. Label every number on the graph."
